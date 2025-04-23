@@ -1,0 +1,7 @@
+- 👋 Hi, I’m Paritosh Chowdhury
+- 👀 I’m interested in making FullStack Web Applications
+- 🌱 I’m currently learning MERN Stack
+- 💞️ I’m looking to collaborate on Web Applications
+- 📫 You can ping me on linkedin
+- 😄 Pronouns: He/his
+- ⚡ Fun fact: I am a Software Engineer
